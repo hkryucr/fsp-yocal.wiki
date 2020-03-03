@@ -4,9 +4,10 @@
      users: {
             1: {
                 id: 1,
-                username: "henryryu",
                 email: "henryryu@gmail.com",
                 zipcode: "94538",
+                firstname: "Henry",
+                lastname: "Ryu",
                 birthday: "2020-02-26",
                 authoredReviewIds: [],
                 userSavedBusinessIds: [3, 4],
@@ -14,9 +15,10 @@
             },
             2: {
                 id: 2,
-                username: "billyjan",
                 email: "billyjan@gmail.com",
                 zipcode: "94121",
+                firstname: "Billy",
+                lastname: "Jan",
                 birthday: "2010-08-21",
                 authoredReviewIds: [1, 2],
                 userSavedBusinessIds: [],
