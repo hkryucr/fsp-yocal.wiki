@@ -15,16 +15,16 @@ MVP List
 * Business index and show page.
 * Google Maps API implementation allows users to find restaurants on maps
 
-## 5. Photo uploading
+## 5. Photo uploading (March 5, 2020)
 * Users can upload their profile photos.
 * Users can upload photos on restaurants.
 
-## 6. Review and rating system
+## 6. Review and rating system (March 7, 2020)
 * Signed-in users may add reviews and rating on restaurants
 * Signed-in users may edit their own reviews and rating
 * Users can view reviews
 
-## 7. Dashboard and Profile
+## 7. Dashboard and Profile (March 9, 2020)
 * Users have a private dashboard of their reviews
 * Users have a private dashboard of their saved restaurants
 * Users have a private dashboard of their profiles
