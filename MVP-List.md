@@ -10,18 +10,19 @@ MVP List
 * Users can be friends with each other
 * Users can't post reviews and rate on the restaurant without logging in
 
-## 4. Review and rating system
-* Signed-in users may add reviews and rating on restaurants
-* Signed-in users may edit their own reviews and rating
-* Users can view reviews
+## 4. Geolocation and location-based search (March 4, 2020)
+* Search for restaurants based on current location or specific location
+* Business index and show page.
+* Google Maps API implementation allows users to find restaurants on maps
 
 ## 5. Photo uploading
 * Users can upload their profile photos.
 * Users can upload photos on restaurants.
 
-## 6. Geolocation and location-based search
-* Search for restaurants based on current location or specific location
-* Google Maps API implementation allows users to locate restaurants on maps
+## 6. Review and rating system
+* Signed-in users may add reviews and rating on restaurants
+* Signed-in users may edit their own reviews and rating
+* Users can view reviews
 
 ## 7. Dashboard and Profile
 * Users have a private dashboard of their reviews
