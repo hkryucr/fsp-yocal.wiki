@@ -118,6 +118,6 @@
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `[:user_id, :business_id]`
+* index on `[:author_id, :business_id]`
 * `author_id` references `users`
 * `business_id` references `businesses`
