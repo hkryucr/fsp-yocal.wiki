@@ -64,7 +64,6 @@
 | `start`        | string    | not null                        |
 | `end`          | string    | not null                        |
 | `day`          | integer   | not null                        |
-| `hours_type`   | string    | not null                        |
 | `business_id`  | integer   | not null, indexed, foreign key  |
 | `created_at`   | datetime  | not null                        |
 | `updated_at`   | datetime  | not null                        |
