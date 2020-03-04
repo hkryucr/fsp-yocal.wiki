@@ -112,12 +112,12 @@
 | `id`            | integer   | not null, primary key          |
 | `author_id`     | integer   | not null, indexed, foreign key |
 | `business_id`   | integer   | not null, indexed, foreign key |
-| `business_name` | integer   | not null                       |
+| `business_name` | string    | not null                       |
 | `rating`        | string    | not null                       |
-| `text`          | string    | not null                       |
+| `text`          | text      | not null                       |
 | `created_at`    | datetime  | not null                       |
 | `updated_at`    | datetime  | not null                       |
 
-* index on `[:user_id, :business_id], unique: true`
+* index on `[:user_id, :business_id]`
 * `author_id` references `users`
 * `business_id` references `businesses`
