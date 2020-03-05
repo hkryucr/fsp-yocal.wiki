@@ -10,21 +10,25 @@ MVP List
 * Users can be friends with each other
 * Users can't post reviews and rate on the restaurant without logging in
 
-## 4. Geolocation and location-based search (March 4, 2020)
+## 4-1. Setting up the backend server (March 4, 2020)
+* Create all necessary associations between tables
+* Properly render all backend routes.
+
+## 4-2Geolocation and location-based search (March 6, 2020)
 * Search for restaurants based on current location or specific location
 * Business index and show page.
 * Google Maps API implementation allows users to find restaurants on maps
 
-## 5. Photo uploading (March 5, 2020)
+## 5. Photo uploading (March 8, 2020)
 * Users can upload their profile photos.
 * Users can upload photos on restaurants.
 
-## 6. Review and rating system (March 7, 2020)
+## 6. Review and rating system (March 9, 2020)
 * Signed-in users may add reviews and rating on restaurants
 * Signed-in users may edit their own reviews and rating
 * Users can view reviews
 
-## 7. Dashboard and Profile (March 9, 2020)
+## 7. Dashboard and Profile (March 11, 2020)
 * Users have a private dashboard of their reviews
 * Users have a private dashboard of their saved restaurants
 * Users have a private dashboard of their profiles
