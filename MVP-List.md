@@ -14,8 +14,8 @@ MVP List
 * Create all necessary associations between tables
 * Properly render all backend routes.
 
-## 4-2Geolocation and location-based search (March 6, 2020)
-* Search for restaurants based on current location or specific location
+## 4-2 Search function (March 6, 2020)
+* Search for restaurants based on search terms or specific location
 * Business index and show page.
 * Google Maps API implementation allows users to find restaurants on maps
 
